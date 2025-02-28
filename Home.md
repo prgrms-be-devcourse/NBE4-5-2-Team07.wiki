@@ -1,6 +1,6 @@
 Welcome to the NBE4-5-2-Team07 wiki!
 
-#깃 컨밴션
+<h1> 깃 컨벤션 </h1>
 
 <ol>
 <li><strong><code>main</code> 브랜치는 항상 배포 가능한 상태를 유지</strong>
