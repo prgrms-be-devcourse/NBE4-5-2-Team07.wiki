@@ -1,5 +1,3 @@
-Welcome to the NBE4-5-2-Team07 wiki!
-
 <h1> 깃 컨벤션 </h1>
 
 <ol>
