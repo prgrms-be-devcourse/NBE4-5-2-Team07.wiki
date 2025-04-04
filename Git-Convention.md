@@ -7,7 +7,7 @@
 </ol>
 <ul>
 <li>브랜치는 영어로!</li>
-<li>권장 유형: <code>feat</code>(기능), <code>fix</code>(버그), <code>docs</code>(문서), <code>refactor</code>(리팩토링)</li>
+<li>권장 유형: <code>feat</code>(기능), <code>fix</code>(버그), <code>docs</code>(문서), <code>refact</code>(리팩토링)</li>
 </ul>
 <ol>
 <li><strong>리뷰 반영</strong>: PR요청 있을 시 자주자주 확인합시다!</li>
